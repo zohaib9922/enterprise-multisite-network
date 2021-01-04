@@ -1,0 +1,23 @@
+/*
+Theme Name: Enterprise Network Theme
+Theme URI: https://example.com
+Author: Zohaib Hassan
+Description: Enterprise multisite theme.
+Version: 1.0
+License: GPL2
+Text Domain: enterprise-network-theme
+*/
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
