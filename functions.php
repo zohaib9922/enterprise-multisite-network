@@ -50,3 +50,5 @@ function ent_register_sidebar() {
 }
 
 add_action('widgets_init', 'ent_register_sidebar');
+
+require_once get_template_directory() . '/includes/theme-options.php';
