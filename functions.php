@@ -53,3 +53,4 @@ add_action('widgets_init', 'ent_register_sidebar');
 
 require_once get_template_directory() . '/includes/theme-options.php';
 require_once get_template_directory() . '/includes/roles.php';
+require_once get_template_directory() . '/includes/performance.php';
